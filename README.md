@@ -31,4 +31,9 @@
 
 <p align="center">GitHub counts, not scores: level = 11 public repositories, HP = 6 followers, MP = 4 selected projects, and contributions = 72 in 2026 (as of Nov 29). Each meter segment represents one count. Inventory totals use the four linked repositories: 6 distinct languages, 0 stars, and 1 fork.</p>
 
+<p align="center">
+  <b>Contribution chart</b><br/>
+  <img src="https://ghchart.rshah.org/thevishessh" alt="Thevishessh's GitHub contribution chart" width="846"/>
+</p>
+
 <p align="center">Vishesh Srivastava · <a href="https://github.com/thevishessh">GitHub</a></p>
