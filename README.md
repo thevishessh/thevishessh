@@ -1,10 +1,9 @@
 <p align="center">
-  <a href="https://github.com/thevishessh">
-    <img src="https://avatars.githubusercontent.com/u/147300319?v=4" alt="Vishesh Srivastava's GitHub profile photo" width="180"/>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
+    <img src="assets/hero-light.svg" alt="Vishesh Srivastava's 16-bit pixel RPG profile HUD" width="846"/>
+  </picture>
 </p>
-
-<p align="center"><b>Vishesh Srivastava</b><br/>Web apps · campus workflows · AI-assisted tools</p>
 
 <p align="center">
   <a href="https://github.com/thevishessh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-guild-dark.svg"/><img src="assets/btn-guild-light.svg" alt="Open GitHub profile"/></picture></a>
