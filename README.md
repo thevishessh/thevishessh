@@ -26,6 +26,10 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sec-data-dark.svg"/>
     <img src="assets/sec-data-light.svg" alt="Player data" width="846"/>
+    <p align="center">
+  <b>Contribution activity</b><br/>
+  <img src="https://ghchart.rshah.org/thevishessh" alt="Thevishessh's GitHub contribution chart"/>
+</p>
   </picture>
 </p>
 
