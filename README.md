@@ -26,13 +26,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sec-data-dark.svg"/>
     <img src="assets/sec-data-light.svg" alt="Player data" width="846"/>
-    <p align="center">
-  <b>Contribution activity</b><br/>
-  <img src="https://ghchart.rshah.org/thevishessh" alt="Thevishessh's GitHub contribution chart"/>
-</p>
   </picture>
 </p>
 
-<p align="center">RPG values map directly to GitHub data: level = 11 public repositories, HP = 6 followers, MP = 4 selected projects, and XP = 0 stars across those projects. Each meter segment represents one count. Inventory totals use the four linked repositories: 6 distinct languages, 0 stars, and 1 fork.</p>
+<p align="center">GitHub counts, not scores: level = 11 public repositories, HP = 6 followers, MP = 4 selected projects, and contributions = 72 in 2026 (as of Nov 29). Each meter segment represents one count. Inventory totals use the four linked repositories: 6 distinct languages, 0 stars, and 1 fork.</p>
 
 <p align="center">Vishesh Srivastava · <a href="https://github.com/thevishessh">GitHub</a></p>
