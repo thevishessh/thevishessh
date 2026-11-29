@@ -1,37 +1,68 @@
-## Profile snapshot
-
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thevishessh"><img src="https://www.gitskins.com/api/section/hero?username=thevishessh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh hero visual" /></a>
+  <img src="https://www.gitskins.com/api/section/hero?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat hero visual" />
 </p>
 
-**Vishesh Srivastava** · Frontend or full-stack engineer
+<p align="center"><b>The Octocat</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-## About
+<p align="center"><a href="https://github.com/octocat">GitHub</a> · <a href="https://github.blog">Website</a></p>
 
-Building useful things and learning in public.
-
-- 👥 **6** followers · **10** following
-
-## Proof at a glance
-
-<table>
-<tr><td align="center"><b>10</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>77</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Core toolkit
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) `Dockerfile` ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-## Selected work
-
-- **[Inboox-AI](https://github.com/thevishessh/Inboox-AI)** — Developed a full-stack AI Email Reply Generator that analyzes incoming emails and produces context-aware responses with tone customization, secure APIs, and scalable architecture. · ⭐ 0
-
-## Let’s connect
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=thevishessh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh social visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat projects visual" />
 </p>
 
-<a href="https://github.com/thevishessh">GitHub</a>
+- [Spoon-Knife](https://github.com/octocat/Spoon-Knife) · ★ 14,252 — This repo is for demonstration purposes only.
+- [Hello-World](https://github.com/octocat/Hello-World) · ★ 4,070 — My first repository on GitHub!
+- [octocat.github.io](https://github.com/octocat/octocat.github.io) · ★ 1,214
+- [hello-worId](https://github.com/octocat/hello-worId) · ★ 843 — My first repository on GitHub.
+- [git-consortium](https://github.com/octocat/git-consortium) · ★ 633 — This repo is for demonstration purposes only.
+- [test-repo1](https://github.com/octocat/test-repo1) · ★ 510
 
-<p align="center"><sub>Vishesh Srivastava · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-remix-ck3z">Recruiter-ready Remix</a> template by <a href="https://www.gitskins.com/creators/yousefi1989">@yousefi1989</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thevishessh">GitSkins</a></sub></p>
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>6</b> public repositories, <b>21,522</b> stars, <b>0</b> contributions in the last year and <b>25,423</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=octocat&theme=neon" alt="octocat contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>The Octocat · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
