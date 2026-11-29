@@ -1,68 +1,34 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh hero visual" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
+    <img src="assets/hero-light.svg" alt="Vishesh Srivastava's 16-bit pixel RPG profile HUD" width="846"/>
+  </picture>
 </p>
-
-<p align="center"><b>Vishesh Srivastava</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
-
-<p align="center"><a href="https://github.com/thevishessh">GitHub</a></p>
-
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh projects visual" />
+  <a href="https://github.com/thevishessh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-guild-dark.svg"/><img src="assets/btn-guild-light.svg" alt="Open GitHub profile"/></picture></a>
+  <a href="https://github.com/thevishessh/Meetique"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-meetique-dark.svg"/><img src="assets/btn-meetique-light.svg" alt="Open Meetique repository"/></picture></a>
+  <a href="https://github.com/thevishessh/Inboox-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-inboox-dark.svg"/><img src="assets/btn-inboox-light.svg" alt="Open Inboox AI repository"/></picture></a>
+  <a href="https://github.com/thevishessh/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"/><img src="assets/btn-portfolio-light.svg" alt="Open portfolio repository"/></picture></a>
 </p>
 
-- [Inboox-AI](https://github.com/thevishessh/Inboox-AI) · ★ 0 — Developed a full-stack AI Email Reply Generator that analyzes incoming emails and produces context-a
-- [DashBoard](https://github.com/thevishessh/DashBoard) · ★ 0
-- [Meetique](https://github.com/thevishessh/Meetique) · ★ 0
-- [skills-copilot-codespaces-vscode](https://github.com/thevishessh/skills-copilot-codespaces-vscode) · ★ 0 — My clone repository
-- [bmw](https://github.com/thevishessh/bmw) · ★ 0
-- [BMW-Replica](https://github.com/thevishessh/BMW-Replica) · ★ 0
-
-</details>
-
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
+<p align="center"><b>Selected quests</b> · four projects built with TypeScript, JavaScript, Java, and web technologies</p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh stack visual" />
+  <a href="https://github.com/thevishessh/Meetique"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-meetique-dark.svg"/><img src="assets/card-meetique-light.svg" alt="Meetique: campus staff meeting booking and visitor check-in" width="417"/></picture></a>
+  <a href="https://github.com/thevishessh/DashBoard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dashboard-dark.svg"/><img src="assets/card-dashboard-light.svg" alt="DashBoard: registrar student records and workflows" width="417"/></picture></a>
+  <br/>
+  <a href="https://github.com/thevishessh/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"/><img src="assets/card-portfolio-light.svg" alt="Portfolio: personal portfolio website" width="417"/></picture></a>
+  <a href="https://github.com/thevishessh/Inboox-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-inboox-dark.svg"/><img src="assets/card-inboox-light.svg" alt="Inboox AI: AI-assisted email reply generator" width="417"/></picture></a>
 </p>
-
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>10</b> public repositories, <b>0</b> stars, <b>77</b> contributions in the last year, a longest streak of <b>3</b> days and <b>6</b> followers.
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh stats visual" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-data-dark.svg"/>
+    <img src="assets/sec-data-light.svg" alt="Player data" width="846"/>
+  </picture>
 </p>
 
-</details>
+<p align="center">RPG values map directly to GitHub data: level = 11 public repositories, HP = 6 followers, MP = 4 selected projects, and XP = 0 stars across those projects. Each meter segment represents one count. Inventory totals use the four linked repositories: 6 distinct languages, 0 stars, and 1 fork.</p>
 
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=thevishessh&theme=neon" alt="thevishessh contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh social visual" />
-</p>
-
-</details>
-
-<p align="center"><sub>Vishesh Srivastava ·</a></sub></p
+<p align="center">Vishesh Srivastava · <a href="https://github.com/thevishessh">GitHub</a></p>
