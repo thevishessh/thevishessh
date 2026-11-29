@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat hero visual" />
+  <img src="https://www.gitskins.com/api/section/hero?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh hero visual" />
 </p>
 
-<p align="center"><b>The Octocat</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
+<p align="center"><b>Vishesh Srivastava</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-<p align="center"><a href="https://github.com/octocat">GitHub</a> · <a href="https://github.blog">Website</a></p>
+<p align="center"><a href="https://github.com/thevishessh">GitHub</a></p>
 
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh projects visual" />
 </p>
 
-- [Spoon-Knife](https://github.com/octocat/Spoon-Knife) · ★ 14,252 — This repo is for demonstration purposes only.
-- [Hello-World](https://github.com/octocat/Hello-World) · ★ 4,070 — My first repository on GitHub!
-- [octocat.github.io](https://github.com/octocat/octocat.github.io) · ★ 1,214
-- [hello-worId](https://github.com/octocat/hello-worId) · ★ 843 — My first repository on GitHub.
-- [git-consortium](https://github.com/octocat/git-consortium) · ★ 633 — This repo is for demonstration purposes only.
-- [test-repo1](https://github.com/octocat/test-repo1) · ★ 510
+- [Inboox-AI](https://github.com/thevishessh/Inboox-AI) · ★ 0 — Developed a full-stack AI Email Reply Generator that analyzes incoming emails and produces context-a
+- [DashBoard](https://github.com/thevishessh/DashBoard) · ★ 0
+- [Meetique](https://github.com/thevishessh/Meetique) · ★ 0
+- [skills-copilot-codespaces-vscode](https://github.com/thevishessh/skills-copilot-codespaces-vscode) · ★ 0 — My clone repository
+- [bmw](https://github.com/thevishessh/bmw) · ★ 0
+- [BMW-Replica](https://github.com/thevishessh/BMW-Replica) · ★ 0
 
 </details>
 
@@ -28,7 +28,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat stack visual" />
+  <img src="https://www.gitskins.com/api/section/stack?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh stack visual" />
 </p>
 
 </details>
@@ -37,10 +37,10 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>6</b> public repositories, <b>21,522</b> stars, <b>0</b> contributions in the last year and <b>25,423</b> followers.
+<b>10</b> public repositories, <b>0</b> stars, <b>77</b> contributions in the last year, a longest streak of <b>3</b> days and <b>6</b> followers.
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh stats visual" />
 </p>
 
 </details>
@@ -50,7 +50,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=octocat&theme=neon" alt="octocat contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=thevishessh&theme=neon" alt="thevishessh contribution activity" />
 </p>
 
 </details>
@@ -60,9 +60,9 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=octocat&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F583231%3Fu%3Da59fef2a493e2b67dd13754231daf220c82ba84d%26v%3D4" alt="octocat social visual" />
+  <img src="https://www.gitskins.com/api/section/social?username=thevishessh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147300319%3Fu%3Db67ebd072b04fa7c152bffd1be586bb54163e539%26v%3D4" alt="thevishessh social visual" />
 </p>
 
 </details>
 
-<p align="center"><sub>The Octocat · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Vishesh Srivastava ·</a></sub></p
